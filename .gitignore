@@ -1,0 +1,10 @@
+Debug/
+Release/
+.metadata/
+.settings/
+*.o
+*.d
+*.elf
+*.map
+*.list
+.DS_Store
