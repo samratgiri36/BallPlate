@@ -1,6 +1,6 @@
 # BallPlate: Ball-on-Plate Balancing Platform
 
-**EENG 3910 final project, University of North Texas, Fall 2026**
+**EENG 3910 final project · University of North Texas · Fall 2026**<br>
 Samrat Giri, Edward Valadez, Oscar Diego · Instructor: Dr. Xinrong Li
 
 <p align="center">
